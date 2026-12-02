@@ -1,7 +1,6 @@
 package java_for_testers;
 
 public class ReverseNumber {
-
 	public static void main(String[] args) {
 		int n=12345;
 		int rev=0;
