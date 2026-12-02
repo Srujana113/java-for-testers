@@ -1,0 +1,18 @@
+package java_for_testers;
+
+public class ReverseNumber {
+
+	public static void main(String[] args) {
+		int n=12345;
+		int rev=0;
+		int digit;
+		while(n>0) {
+		    digit=n%10;
+			rev=rev*10+digit;
+			n=n/10;
+		}		
+	System.out.println("Hello World"+" Reverse of given number is "+rev);
+
+	}
+
+}
