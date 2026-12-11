@@ -1,6 +1,6 @@
 package java_for_testers;
 
-import java.util.HashMap;
+//import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
