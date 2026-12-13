@@ -1,0 +1,6 @@
+username,password,expected
+admin,admin123,success
+admin,wrong,failure
+
+,admin123,failure
+guest,,failure
